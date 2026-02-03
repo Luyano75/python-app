@@ -1,0 +1,9 @@
+
+
+services:
+  webapp:
+    build: .
+    image: luyano75/python-counter-app:1.0  # <--- AJOUTEZ CETTE LIGNE
+    ports:
+      - "5000:5000"
+    container_name: python-counter-app
